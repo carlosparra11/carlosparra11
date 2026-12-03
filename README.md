@@ -2,7 +2,7 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on obtaining a Master's Degree in Computer's Science.
+- 🔭 I’m currently working on obtaining a Master's Degree in Computer Science.
 - 🌱 I’m currently learning new coding languages.
 - 👯 I’m looking to collaborate on any beginner-level projects.
 - 🤔 I’m looking for help with the basics and setting a good foundation for myself :D
